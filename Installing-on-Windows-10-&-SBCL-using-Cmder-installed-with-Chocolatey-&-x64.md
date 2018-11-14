@@ -1,4 +1,4 @@
-# After the initially trick setup, MSYS2 is an amazingly clean build environment.  
+## # After the initially trick setup, MSYS2 is an amazingly clean build environment.  
 I have switched over to this method and voided the messy approach of copying dll's all over the place:
 
 1.	Make sure and uninstall python, make, git and other elements that you'd rather have in MSYS anyway.  MSYS works with windows programs but installs a linux toolchain and impossible to setup programs like SDL2 for compiling software.  
@@ -25,12 +25,8 @@ I have switched over to this method and voided the messy approach of copying dll
 
 ***
 
-***
 
-
-***
-
-# This is the other option for using full Cmder and not MSYS2:
+## # This is the other option for using full Cmder and not MSYS2:
 
 	1. Install Cmder using Chocolatey: https://chocolatey.org/packages/Cmder
 	2. Download and copy all the SDL, SDL_image and SDL_ttf DLL's to SBCL's .exe folder:
