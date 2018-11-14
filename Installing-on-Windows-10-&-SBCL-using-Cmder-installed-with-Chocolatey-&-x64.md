@@ -1,4 +1,5 @@
-After the initially trick setup, MSYS2 is an amazingly clean build environment.  I have switched over to this method and voided the messy approach of copying dll's all over the place:
+# After the initially trick setup, MSYS2 is an amazingly clean build environment.  
+I have switched over to this method and voided the messy approach of copying dll's all over the place:
 
 1.	Make sure and uninstall python, make, git and other elements that you'd rather have in MSYS anyway.  MSYS works with windows programs but installs a linux toolchain and impossible to setup programs like SDL2 for compiling software.  
 2.	`choco install cmdermini` instead of full cmder.  This will ensure that there no conflicts with executable bash commands.  The regular CMDER installs git for windows and additional stuff that will conflict with MSYS exectuables.
@@ -16,8 +17,7 @@ After the initially trick setup, MSYS2 is an amazingly clean build environment. 
 
 6.	The `MSYS2_PATH_TYPE=inherit` is the critical piece here that allows MSYS2 to access all the executables in the system PATH.  This can cause issues though if you've installed duplicate programs via pacman and from somewhere else like chocolatey.  I uninstalled all bash/gnu/unix windows programs and commands and now only use what I install from MSYS2.
 7.	Use pacboy with the :x to quickly install x64 packages
-8.	> pacboy -S emacs:x toolchain:x SDL2:x SDL2_gfx:x SDL2_image:x
-> SDL2_ttf:x libffi:x
+8.	> pacboy -S emacs:x toolchain:x SDL2:x SDL2_gfx:x SDL2_image:x SDL2_ttf:x libffi:x
 
 9.	Go through all of this aside from the ZSH stuff, use what you like.  Good stuff here:https://medium.com/@borekb/zsh-via-msys2-on-windows-3964a943b1ce
 10.	Read this for reference: https://zyzyz.github.io/en/2017/10/Integrate-MSYS2-into-Cmder/
@@ -25,8 +25,12 @@ After the initially trick setup, MSYS2 is an amazingly clean build environment. 
 
 ***
 
+***
 
-This is the other option for using full Cmder and not MSYS2:
+
+***
+
+# This is the other option for using full Cmder and not MSYS2:
 
 	1. Install Cmder using Chocolatey: https://chocolatey.org/packages/Cmder
 	2. Download and copy all the SDL, SDL_image and SDL_ttf DLL's to SBCL's .exe folder:
