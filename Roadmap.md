@@ -1,0 +1,6 @@
+- Bugs.
+- Testing.
+- Platform-specific / installation issues.
+- Missing features (that people might expect to have, like drawing in input functions).
+- Nice-to-have features.
+- Infrastructure (a website; a Discord channel where people can come for help; documentation for everything; tutorials).
