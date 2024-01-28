@@ -30,6 +30,7 @@ An example of some features that a user might expect to find in a graphics playg
 * Vectors.
 * Simple verlet physics (particles, springs, sticks, gravity, borders).
 * Perlin noise and related stuff (pending: https://github.com/vydd/sketch/issues/115).
+* Easy export/distribution of the sketch as an application.
 
 One objection to this approach is that maybe the sketch user won't want to depend on a massive library with all these capabilities, or e.g. they may wish to swap out one implementation of audio-handling for another (Gleefre's example).
 
