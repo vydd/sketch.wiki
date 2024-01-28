@@ -17,7 +17,7 @@ Consider the idea of sketch as a graphics playground. Users can prototype and ex
 
 A selected quote from vydd: "Part of being at a playground is interacting with the ready-made". In this version of sketch, it has built-in capabilities for a variety of graphics applications, that the user can easily experiment with.
 
-For example...
+An example of some features that a user might expect to find in a graphics playground:
 
 * An entity system, with efficient spatial data structures. (Already added, but lacks documentation & efficient data structures).
 * A scene abstraction, as found in game engines. Games will have separate scenes for the menu, the main game loop, etc. Each scene has its own state, logic, and drawing code.
