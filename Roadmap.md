@@ -15,7 +15,7 @@ One approach to directing our efforts in developing sketch is to ask the questio
 
 Consider the idea of sketch as a graphics playground. Users can prototype and experiment in diverse areas: "electronic art, visual design, game prototyping, game making, computer graphics, exploration of human-computer interaction, and more".
 
-A selected quote from vydd: "Part of being at a playground is interacting with the ready-made". In this version of sketch, it has built-in capabilities for a variety of graphics applications that the user can easily experiment with.
+A selected quote from vydd: "Part of being at a playground is interacting with the ready-made". In this conception of sketch, it has built-in capabilities for a variety of graphics applications that the user can easily experiment with.
 
 An example of some features that a user might expect to find in a graphics playground:
 
