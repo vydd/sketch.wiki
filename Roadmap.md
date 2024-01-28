@@ -13,7 +13,7 @@ Issues, and contributions to the sketch project, can be roughly grouped into the
 
 One approach to directing our efforts in developing sketch is to ask the question: what IS sketch? And what is it supposed to do?
 
-Consider, for example, the idea of sketch as a graphics playground. Users can prototype and experiment in diverse areas: "electronic art, visual design, game prototyping, game making, computer graphics, exploration of human-computer interaction, and more".
+Consider the idea of sketch as a graphics playground. Users can prototype and experiment in diverse areas: "electronic art, visual design, game prototyping, game making, computer graphics, exploration of human-computer interaction, and more".
 
 A selected quote from vydd: "Part of being at a playground is interacting with the ready-made". In this version of sketch, it has built-in capabilities for a variety of graphics applications, that the user can easily experiment with.
 
